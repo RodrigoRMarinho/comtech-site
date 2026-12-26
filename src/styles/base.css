@@ -4,7 +4,7 @@
    ======================================== */
 
 /* Google Fonts - Poppins (manual da marca) */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+/* Poppins carregada via <link> no <head> de cada página (evita @import bloqueante) */
 
 /* ========================================
    MODERN CSS RESET
