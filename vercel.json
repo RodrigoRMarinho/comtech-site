@@ -1,4 +1,26 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/embalagem-tyvek",
+      "destination": "/tymax",
+      "permanent": true
+    },
+    {
+      "source": "/embalagem-tyvek.html",
+      "destination": "/tymax",
+      "permanent": true
+    },
+    {
+      "source": "/indicador-biologico",
+      "destination": "/indicadores-biologicos",
+      "permanent": true
+    },
+    {
+      "source": "/indicador-biologico.html",
+      "destination": "/indicadores-biologicos",
+      "permanent": true
+    }
+  ]
 }
