@@ -40,6 +40,7 @@ export default defineConfig({
                 locacao_cama_hospitalar_goiania: resolve(__dirname, 'locacao-cama-hospitalar-goiania.html'),
                 autoclaves: resolve(__dirname, 'autoclaves.html'),
                 etiquetas_autoclave: resolve(__dirname, 'etiquetas-autoclave.html'),
+                fita_indicadora_vh2o2: resolve(__dirname, 'fita-indicadora-vh2o2.html'),
             },
         },
     },

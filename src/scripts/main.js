@@ -294,3 +294,12 @@ function openWhatsApp(message = '') {
 
 // Expose to global scope for inline onclick
 window.openWhatsApp = openWhatsApp;
+
+
+// Evento de conversão: clique em links do WhatsApp (GTM/GA4)
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+  if (!a) return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'clique_whatsapp', link_url: a.href, pagina: location.pathname });
+});
