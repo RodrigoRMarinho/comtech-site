@@ -246,6 +246,8 @@ function animateCounters() {
 
   counters.forEach(counter => {
     const target = parseInt(counter.getAttribute('data-target'), 10);
+    const suffix = counter.textContent.replace(/^[\d.,\s]+/, '');
+    const sfx = suffix ? (/^\s*mil/.test(suffix) ? ' ' + suffix.trim() : suffix) : '';
     const duration = 2000;
     const step = target / (duration / 16);
     let current = 0;
@@ -253,10 +255,10 @@ function animateCounters() {
     const updateCounter = () => {
       current += step;
       if (current < target) {
-        counter.textContent = Math.floor(current);
+        counter.textContent = Math.floor(current) + sfx;
         requestAnimationFrame(updateCounter);
       } else {
-        counter.textContent = target;
+        counter.textContent = target + sfx;
       }
     };
 
