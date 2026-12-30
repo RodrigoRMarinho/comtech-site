@@ -41,6 +41,8 @@ export default defineConfig({
                 autoclaves: resolve(__dirname, 'autoclaves.html'),
                 etiquetas_autoclave: resolve(__dirname, 'etiquetas-autoclave.html'),
                 fita_indicadora_vh2o2: resolve(__dirname, 'fita-indicadora-vh2o2.html'),
+                noticias: resolve(__dirname, 'noticias/index.html'),
+                noticia_cp_1422: resolve(__dirname, 'noticias/consulta-publica-anvisa-1422-validacao-cme.html'),
             },
         },
     },
